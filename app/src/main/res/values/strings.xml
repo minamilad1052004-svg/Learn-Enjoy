@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">عالم الأشكال</string>
+    <string name="game_full_title">عالم الأشكال المتشابهة</string>
+    <string name="game_subtitle">مغامرة ممتعة لتعلم الأشكال الهندسية</string>
+
+    <!-- Child Name & Greeting -->
+    <string name="default_child_name">البطل الصغير</string>
+    <string name="child_name_label">اسمك (اختياري)</string>
+    <string name="child_name_placeholder">اكتب اسمك هنا...</string>
+    <string name="welcome_mascot_message">أهلاً بك يا %1$s! هل أنت مستعد لمغامرة الأشكال الممتعة؟</string>
+
+    <!-- HUD & Controls -->
+    <string name="stars_label">النجوم</string>
+    <string name="correct_answers_label">صحيحة</string>
+    <string name="wrong_answers_label">محاولات</string>
+    <string name="progress_label">مستوى الإنجاز</string>
+    <string name="btn_repeat_question">إعادة السؤال</string>
+    <string name="btn_next_question">السؤال التالي</string>
+    <string name="btn_finish_stage">إنهاء المرحلة</string>
+    <string name="btn_restart_game">إعادة اللعبة من البداية</string>
+    <string name="btn_play_again">العب مرة أخرى</string>
+    <string name="btn_back_to_map">خريطة المغامرة</string>
+    <string name="btn_continue_next_stage">المرحلة التالية</string>
+    <string name="btn_view_certificate">شهادة الإنجاز</string>
+    <string name="btn_listen_again">استمع مرة أخرى</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_confirm_restart">نعم، ابدأ من جديد</string>
+
+    <!-- Dialogs & Prompts -->
+    <string name="restart_dialog_title">إعادة اللعبة من البداية؟</string>
+    <string name="restart_dialog_message">سيتم تصفير النجوم والمراحل والبدء في مغامرة جديدة بأسئلة مختلفة. هل أنت متأكد؟</string>
+    <string name="locked_stage_message">أكمل المرحلة السابقة أولاً يا بطل لفتح هذه المرحلة!</string>
+    <string name="encourage_try_again">حاول مرة أخرى، أنت تستطيع!</string>
+    <string name="sound_toggle_cd">تبديل الصوت</string>
+    <string name="back_button_cd">العودة للخريطة</string>
+    <string name="mascot_cd">صديقك نجمو يشجعك</string>
+    <string name="champion_badge_cd">ميدالية بطل الأشكال</string>
+    <string name="world_background_cd">خلفية عالم الأشكال</string>
+
+    <!-- Stages -->
+    <string name="stage_1_title">تعرف على الشكل</string>
+    <string name="stage_1_subtitle">اضغط على كل شكل لتسمع اسمه وتتعرف عليه</string>
+    <string name="stage_2_title">أوجد الشكل المشابه</string>
+    <string name="stage_2_subtitle">اختر الشكل المطابق حتى لو اختلف لونه أو حجمه</string>
+    <string name="stage_3_title">اسحب وطابق</string>
+    <string name="stage_3_subtitle">اسحب كل شكل من اليمين وضعه على الشكل المطابق له في اليسار</string>
+    <string name="stage_4_title">اكتشف الاختلاف</string>
+    <string name="stage_4_subtitle">ثلاثة أشكال متشابهة وواحد مختلف، أين الشكل المختلف؟</string>
+    <string name="stage_5_title">تحدي الأبطال</string>
+    <string name="stage_5_subtitle">اختر كل الأشكال المتشابهة في الشكل الأساسي مهما اختلف اللون أو الحجم أو الاتجاه</string>
+
+    <!-- Certificate Screen -->
+    <string name="certificate_header">شهادة إنجاز</string>
+    <string name="certificate_title">ميدالية بطل الأشكال</string>
+    <string name="certificate_awarded_to">تُمنح هذه الشهادة بكل فخر إلى البطل:</string>
+    <string name="certificate_body">لإتمامه جميع مراحل مغامرة عالم الأشكال المتشابهة بنجاح وتميز وملاحظة رائعة!</string>
+    <string name="stat_total_stars">مجموع النجوم</string>
+    <string name="stat_correct_count">الإجابات الصحيحة</string>
+    <string name="stat_completion_rate">نسبة الإنجاز</string>
+</resources>

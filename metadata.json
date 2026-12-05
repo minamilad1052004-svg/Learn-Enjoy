@@ -1,0 +1,6 @@
+{
+  "name": "عالم الأشكال",
+  "description": "لعبة تعليمية تفاعلية للأطفال لتعلم الأشكال الهندسية ومطابقتها وتنمية الملاحظة عبر 5 مراحل ممتعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
